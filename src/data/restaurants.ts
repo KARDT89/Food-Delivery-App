@@ -1,0 +1,77 @@
+import { Restaurant } from '../types';
+
+export const RESTAURANTS: Restaurant[] = [
+  {
+    id: '1',
+    name: 'Spice Garden',
+    cuisine: 'Indian · Biryani · Curry',
+    rating: 4.7,
+    deliveryTime: '25-35 min',
+    minOrder: 150,
+    image: '🍛',
+    items: [
+      { id: 'i1', name: 'Chicken Biryani', price: 220, description: 'Fragrant basmati rice with tender chicken' },
+      { id: 'i2', name: 'Paneer Butter Masala', price: 180, description: 'Creamy tomato-based paneer curry' },
+      { id: 'i3', name: 'Garlic Naan', price: 40, description: 'Tandoor-baked leavened bread' },
+      { id: 'i4', name: 'Dal Makhani', price: 160, description: 'Slow-cooked black lentils in butter' },
+    ],
+  },
+  {
+    id: '2',
+    name: 'Burger Lab',
+    cuisine: 'American · Burgers · Fast Food',
+    rating: 4.4,
+    deliveryTime: '20-30 min',
+    minOrder: 99,
+    image: '🍔',
+    items: [
+      { id: 'b1', name: 'Classic Smash Burger', price: 199, description: 'Double smashed patty, American cheese, pickles' },
+      { id: 'b2', name: 'Crispy Chicken Burger', price: 179, description: 'Buttermilk fried chicken, coleslaw, sriracha mayo' },
+      { id: 'b3', name: 'Loaded Fries', price: 119, description: 'Crinkle cut fries with cheese sauce & jalapeños' },
+      { id: 'b4', name: 'Oreo Shake', price: 129, description: 'Thick blended oreo milkshake' },
+    ],
+  },
+  {
+    id: '3',
+    name: 'Sushi Nori',
+    cuisine: 'Japanese · Sushi · Ramen',
+    rating: 4.8,
+    deliveryTime: '35-45 min',
+    minOrder: 300,
+    image: '🍣',
+    items: [
+      { id: 's1', name: 'Dragon Roll (8pcs)', price: 380, description: 'Shrimp tempura, avocado, eel sauce' },
+      { id: 's2', name: 'Tonkotsu Ramen', price: 320, description: 'Rich pork bone broth, chashu, soft egg' },
+      { id: 's3', name: 'Edamame', price: 120, description: 'Salted steamed soybeans' },
+      { id: 's4', name: 'Mochi Ice Cream', price: 180, description: 'Three-piece assorted mochi' },
+    ],
+  },
+  {
+    id: '4',
+    name: 'Pizza Republic',
+    cuisine: 'Italian · Pizza · Pasta',
+    rating: 4.3,
+    deliveryTime: '30-40 min',
+    minOrder: 200,
+    image: '🍕',
+    items: [
+      { id: 'p1', name: 'Margherita (12")', price: 280, description: 'San Marzano tomato, fresh mozzarella, basil' },
+      { id: 'p2', name: 'Pepperoni Feast (12")', price: 340, description: 'Double pepperoni, mozzarella, oregano' },
+      { id: 'p3', name: 'Aglio e Olio', price: 220, description: 'Spaghetti with garlic, olive oil, chili flakes' },
+      { id: 'p4', name: 'Tiramisu', price: 160, description: 'Classic Italian mascarpone dessert' },
+    ],
+  },
+  {
+    id: '123',
+    name: 'Deep Link Kitchen',
+    cuisine: 'Fusion · Multi-Cuisine',
+    rating: 4.6,
+    deliveryTime: '20-30 min',
+    minOrder: 100,
+    image: '🔗',
+    items: [
+      { id: 'd1', name: 'Link Burger', price: 199, description: 'The one you deep linked to' },
+      { id: 'd2', name: 'Router Rolls', price: 149, description: 'Navigated straight to your door' },
+    ],
+  },
+];
